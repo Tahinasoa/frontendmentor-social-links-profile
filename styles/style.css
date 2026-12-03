@@ -48,6 +48,7 @@ main {
 .photo {
     margin-top: 0.5rem;
     width: 88px;
+    height: auto;
     border-radius: 44px;
 }
 
